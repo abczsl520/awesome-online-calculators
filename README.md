@@ -6,6 +6,7 @@ A curated list of the best free online calculators organized by category.
 - [Mortgage Calculator](https://go-calc.com/tools/mortgage-calculator/) - Calculate monthly payments
 - [Compound Interest Calculator](https://go-calc.com/tools/compound-interest-calculator/) - Project investment growth
 - [Loan Calculator](https://go-calc.com/tools/loan-calculator/) - Compare loan options
+- [Gaming PC Host Earnings Calculator](https://www.ministryofgaming.com/hosts#earnings) - Estimate monthly host payout from your hardware, hourly price, and expected booking rate, after the platform fee and before electricity costs.
 
 ## Health & Fitness
 - [BMI Calculator](https://go-calc.com/tools/bmi-calculator/) - Body Mass Index
