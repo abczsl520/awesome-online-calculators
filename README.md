@@ -21,6 +21,7 @@ A curated list of the best free online calculators organized by category.
 - [Percentage Calculator](https://go-calc.com/tools/percentage-calculator/) - All percentage calculations
 - [Fraction Calculator](https://go-calc.com/tools/fraction-calculator/) - Add, subtract, multiply fractions
 - [GPA Calculator](https://go-calc.com/tools/gpa-calculator/) - Calculate grade point average
+- [Weighted Grade Calculator](https://weightedgradecalculatoronline.com/) - Calculate weighted and final grades
 
 ## Contributing
 PRs welcome! Add your favorite free calculator tools.
