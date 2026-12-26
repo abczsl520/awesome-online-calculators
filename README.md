@@ -6,6 +6,7 @@ A curated list of the best free online calculators organized by category.
 - [Mortgage Calculator](https://go-calc.com/tools/mortgage-calculator/) - Calculate monthly payments
 - [Compound Interest Calculator](https://go-calc.com/tools/compound-interest-calculator/) - Project investment growth
 - [Loan Calculator](https://go-calc.com/tools/loan-calculator/) - Compare loan options
+- [TikTok Shop Fee Calculator](https://tiktok-shop-fee-calculator.pages.dev/) - Free US TikTok Shop fee calculator: 6% referral fee (5% fine jewelry/pre-owned) on item price plus buyer-paid shipping, creator commission, payout, profit and break-even price per sale. No sign-up.
 
 ## Health & Fitness
 - [BMI Calculator](https://go-calc.com/tools/bmi-calculator/) - Body Mass Index
