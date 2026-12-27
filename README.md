@@ -6,6 +6,7 @@ A curated list of the best free online calculators organized by category.
 - [Mortgage Calculator](https://go-calc.com/tools/mortgage-calculator/) - Calculate monthly payments
 - [Compound Interest Calculator](https://go-calc.com/tools/compound-interest-calculator/) - Project investment growth
 - [Loan Calculator](https://go-calc.com/tools/loan-calculator/) - Compare loan options
+- [Elegant Life Discount Calculator](https://elegantlifeguides.com/calculators/discount-calculator.html) - Sale price and saving from a price and discount percentage, including a second discount
 
 ## Health & Fitness
 - [BMI Calculator](https://go-calc.com/tools/bmi-calculator/) - Body Mass Index
