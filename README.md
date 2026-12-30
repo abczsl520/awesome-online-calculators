@@ -11,6 +11,7 @@ A curated list of the best free online calculators organized by category.
 - [BMI Calculator](https://go-calc.com/tools/bmi-calculator/) - Body Mass Index
 - [Calorie Calculator](https://go-calc.com/tools/calorie-calculator/) - Daily calorie needs
 - [Body Fat Calculator](https://go-calc.com/tools/body-fat-calculator/) - Estimate body fat percentage
+- [HYROX Training Plan](https://hyrox-training-plan-sepia.vercel.app/) - Free HYROX plan generator with finish-time estimate from a 5 km time
 
 ## Unit Conversion
 - [Kg to Lbs](https://conv-kit.com/tools/kg-to-lbs/) - Kilogram to pound conversion
